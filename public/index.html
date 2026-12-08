@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheick N'Diaye · Je conçois et je livre des logiciels B2B</title>
+<meta name="description" content="Product builder à Dakar. Samalid, Kanaga, Relais : des logiciels B2B en production, conçus, priorisés et livrés avec des agents IA. 311 commits en 8 semaines, plus de 1 100 tests.">
+<meta property="og:title" content="Cheick N'Diaye · Je conçois et je livre des logiciels B2B">
+<meta property="og:description" content="3 produits en ligne, 5 apps en test, 311 commits en 8 semaines. Product builder, data et agents IA.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Cheick Sidath N'Diaye","jobTitle":"Product Builder","email":"mailto:cheick@cheickstudio.com","address":{"@type":"PostalAddress","addressLocality":"Dakar","addressCountry":"SN"},"sameAs":["https://github.com/ROCK2345T"],"knowsAbout":["Product Management","SaaS B2B","Intégrations API","SEO","Data","Agents IA"]}
+</script>
+<style>
+:root{--fg:#0a0a0a;--muted:#6b6b6b;--line:#ececec;--card:#fff;--soft:#f5f5f5;--accent:#ff3300}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Geist,ui-sans-serif,system-ui,sans-serif;color:var(--fg);background:#fff;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.dots{z-index:-1;position:fixed;inset:0 auto auto 0;width:420px;height:320px;pointer-events:none;background-image:radial-gradient(#d6d6d6 1px,transparent 1px);background-size:32px 32px;-webkit-mask-image:radial-gradient(ellipse at 30% 30%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 30% 30%,#000 10%,transparent 70%);opacity:.7}
+.wrap{max-width:1280px;margin:0 auto;padding:56px 32px;display:grid;grid-template-columns:380px 1fr;gap:72px}
+aside{position:sticky;top:56px;align-self:start}
+.avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;box-shadow:0 8px 24px rgba(0,0,0,.12),0 0 0 4px #fff}
+h1{font-size:44px;line-height:1.05;letter-spacing:-.03em;font-weight:700;margin:28px 0 14px}
+.lead{font-size:19px;color:var(--muted);margin-bottom:22px}
+.lead b,.fact b{color:var(--fg);font-weight:600}
+.fact{font-size:18px;color:var(--muted);margin-bottom:22px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.dark{background:var(--fg);color:#fff}
+.btn.light{border:1px solid var(--line);background:#fff}
+.socials{display:flex;gap:20px;color:var(--muted);font-size:15px;flex-wrap:wrap}
+.socials a{text-decoration:none;display:inline-flex;align-items:center;gap:7px}
+.socials a:hover{color:var(--fg)}
+.socials svg{width:17px;height:17px}
+.dispo{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);margin-top:26px;padding:8px 12px;border:1px solid var(--line);border-radius:999px}
+.dispo i{width:8px;height:8px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 3px #dcfce7}
+.panel{border:1px solid var(--line);border-radius:24px;padding:28px 30px;background:var(--card);box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.big{font-size:32px;font-weight:700;letter-spacing:-.02em}
+.big small{font-size:19px;font-weight:400;color:var(--muted);letter-spacing:0}
+.panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.pill{border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:15px;color:var(--fg)}
+#chart{width:100%;height:auto;display:block;margin-top:18px}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-top:14px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.section-head{display:flex;justify-content:space-between;align-items:baseline;margin:56px 0 18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.section-head h2{font-size:20px;font-weight:600;letter-spacing:-.01em}
+.section-head span{color:var(--muted);font-size:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{border:1px solid var(--line);border-radius:24px;padding:26px 28px 22px;text-decoration:none;display:flex;flex-direction:column;background:#fff;transition:box-shadow .2s,transform .2s}
+a.card:hover{box-shadow:0 10px 30px rgba(0,0,0,.07);transform:translateY(-2px)}
+.card-top{display:flex;align-items:center;gap:14px}
+.ico{width:40px;height:40px;border-radius:10px;flex:none;display:grid;place-items:center;font-weight:700;color:#fff;font-size:18px;overflow:hidden}
+.ico img{width:100%;height:100%}
+.card h3{font-size:21px;font-weight:600;letter-spacing:-.01em;flex:1}
+.badge{font-size:14px;font-weight:500;background:var(--soft);border-radius:999px;padding:5px 11px;white-space:nowrap}
+.badge.live{background:#ecfdf3;color:#067647}
+.badge.team{background:#eff4ff;color:#1d4ed8}
+.badge.test{background:#fff7ed;color:#b54708}
+.card p{color:var(--muted);font-size:17px;margin:14px 0 6px}
+.meta{font-size:14px;color:var(--muted);margin-bottom:12px}
+.meta b{color:var(--fg);font-weight:600}
+.spark{width:100%;height:64px;margin-top:auto}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.how .card h3{font-size:18px}
+.how .card p{font-size:16px;margin-top:10px}
+.num{font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.04em;margin-bottom:10px}
+.cases{border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.cases a{display:flex;justify-content:space-between;gap:16px;padding:18px 24px;text-decoration:none;border-bottom:1px solid var(--line);font-size:17px}
+.cases a:last-child{border-bottom:0}
+.cases a:hover{background:var(--soft)}
+.cases em{font-style:normal;color:var(--muted);font-size:15px;white-space:nowrap}
+footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media (max-width:1020px){
+ .wrap{grid-template-columns:1fr;gap:40px;padding:36px 20px}
+ aside{position:static}
+ .grid,.how{grid-template-columns:1fr}
+ h1{font-size:38px}
+ .panel{padding:22px 18px}
+ .cases a{flex-direction:column;gap:2px}
+}
+</style>
+</head>
+<body>
+<div class="dots" aria-hidden="true"></div>
+<div class="wrap">
+
+<aside>
+  <img class="avatar" src="/img/cheick.jpg" alt="Cheick N'Diaye" width="120" height="120">
+  <h1>Cheick N'Diaye</h1>
+  <p class="lead">Je conçois, je priorise et je livre des <b>logiciels B2B</b>, du problème client jusqu'à la production.</p>
+  <p class="fact"><b>3</b> produits en ligne, <b>5</b> apps en test, <b>311</b> commits en 8 semaines et plus de <b>1 100</b> tests automatisés.</p>
+  <p class="fact">Des agents IA dans ma boucle de delivery, <b>tous les jours</b>. Chaque décision est écrite avec sa raison.</p>
+  <div class="cta">
+    <a class="btn dark" href="mailto:cheick@cheickstudio.com">Me contacter</a>
+    <a class="btn light" href="https://github.com/ROCK2345T/product-portfolio">Étude de cas</a>
+  </div>
+  <div class="socials">
+    <a href="https://github.com/ROCK2345T"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
+    <a href="mailto:cheick@cheickstudio.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>E-mail</a>
+    <a href="https://samalid.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>samalid.com</a>
+  </div>
+  <div class="dispo"><i></i>Disponible en freelance · janvier à juin 2027</div>
+</aside>
+
+<main>
+  <section class="panel" aria-labelledby="rythme">
+    <div class="panel-head">
+      <div id="rythme" class="big">311 commits <small>en 8 semaines</small></div>
+      <div class="pill">19 oct → 8 déc 2026</div>
+    </div>
+    <svg id="chart" viewBox="0 0 820 300" role="img" aria-label="Commits par semaine et par produit, du 19 octobre au 8 décembre 2026"></svg>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <div class="section-head"><h2>Mes produits</h2><span>9</span></div>
+  <div class="grid" id="products"></div>
+
+  <div class="section-head"><h2>Comment je travaille</h2><span>3</span></div>
+  <div class="how">
+    <div class="card"><div class="num">01 · DÉCIDER</div><h3>Le problème avant la fonctionnalité</h3><p>PRD vivant et decision log daté : chaque arbitrage est écrit avec sa raison, et une décision annulée est barrée, pas effacée.</p></div>
+    <div class="card"><div class="num">02 · MESURER</div><h3>Une promesse ne s'affiche pas avant d'être mesurée</h3><p>Coût unitaire, taux de réussite, funnel : on mesure, puis on priorise. La recherche de décideurs est passée de 25 % à 85 % de réussite en labo.</p></div>
+    <div class="card"><div class="num">03 · LIVRER</div><h3>Des agents IA, avec des garde-fous</h3><p>Audits multi-agents, tests, recherche et exécution. Plafonds de dépense, interrupteurs éteints par défaut, vérification dans un vrai navigateur.</p></div>
+  </div>
+
+  <div class="section-head"><h2>Études de cas</h2><span>GitHub</span></div>
+  <div class="cases">
+    <a href="https://github.com/ROCK2345T/product-portfolio/blob/main/docs/01-samalid-produit-et-decisions.md">Samalid : roadmap, priorisation et decision log <em>Produit</em></a>
+    <a href="https://github.com/ROCK2345T/product-portfolio/blob/main/docs/02-samalid-architecture-et-api.md">Architecture, 10+ intégrations API, paiement idempotent <em>Tech</em></a>
+    <a href="https://github.com/ROCK2345T/product-portfolio/blob/main/docs/03-samalid-data-seo-pricing.md">Data, SEO programmatique et pricing <em>Croissance</em></a>
+    <a href="https://github.com/ROCK2345T/product-portfolio/blob/main/docs/04-delivery-avec-agents-ia.md">Livrer plus vite avec des agents IA, et quand ne pas en mettre <em>Méthode</em></a>
+    <a href="https://github.com/ROCK2345T/product-portfolio/blob/main/docs/06-relais.md">Relais : itérer sur la donnée d'une prospection pilotée par agent <em>Data</em></a>
+  </div>
+
+  <footer><span>© 2026 Cheick Sidath N'Diaye · Dakar</span><span>Chiffres tirés de l'historique Git et des suites de tests, au 8 décembre 2026.</span></footer>
+</main>
+</div>
+
+<script>
+// Commits par semaine ISO (S43 à S50, 2026), tirés de git log de chaque dépôt.
+const weeks=["19 oct","26 oct","2 nov","9 nov","16 nov","23 nov","30 nov","7 déc"];
+const series=[
+ {name:"Samalid",color:"#0a0a0a",data:[0,0,0,0,56,18,16,0]},
+ {name:"Relais",color:"#6b6b6b",data:[0,0,0,18,8,3,28,6]},
+ {name:"Kanaga",color:"#a3b84a",data:[0,0,0,0,2,0,2,2]},
+ {name:"CRM en équipe",color:"#3b6fe0",data:[18,8,2,0,12,18,0,0]},
+ {name:"Apps mobiles",color:"#f59e0b",data:[0,0,0,0,0,0,94,0]}
+];
+const NS="http://www.w3.org/2000/svg",svg=document.getElementById("chart");
+const el=(t,a,p=svg)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+const L=56,R=810,T=10,B=262,max=150,bw=52,step=(R-L)/weeks.length;
+el("defs",{}).innerHTML='<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#9a9a9a" stroke-width="2"/></pattern>';
+[0,50,100,150].forEach(v=>{const y=B-(v/max)*(B-T);el("line",{x1:L,x2:R,y1:y,y2:y,stroke:"#ececec","stroke-dasharray":v?"3 4":""});const t=el("text",{x:L-12,y:y+5,"text-anchor":"end","font-size":14,fill:"#8a8a8a"});t.textContent=v});
+weeks.forEach((w,i)=>{let y=B;const x=L+i*step+(step-bw)/2,last=i===weeks.length-1;
+ series.forEach((s,j)=>{const v=s.data[i];if(!v)return;const h=(v/max)*(B-T);y-=h;
+  el("rect",{x,y,width:bw,height:Math.max(h-1.5,1),rx:4,fill:last?"url(#hatch)":s.color}).appendChild(document.createElementNS(NS,"title")).textContent=s.name+" : "+v+" commits";});
+ const tot=series.reduce((a,s)=>a+s.data[i],0);const tt=el("text",{x:x+bw/2,y:y-8,"text-anchor":"middle","font-size":13,fill:"#0a0a0a","font-weight":600});tt.textContent=tot;
+ const t=el("text",{x:x+bw/2,y:B+26,"text-anchor":"middle","font-size":14,fill:"#8a8a8a"});t.textContent=w;});
+document.getElementById("legend").innerHTML=series.map(s=>`<span><i style="background:${s.color}"></i>${s.name}</span>`).join("")+'<span><i style="background:repeating-linear-gradient(45deg,#9a9a9a 0 2px,#fff 2px 4px)"></i>Semaine en cours</span>';
+
+const products=[
+ {n:"Samalid",url:"https://samalid.com",img:"/img/samalid.svg",b:"En production",c:"live",p:"Des numéros qui passent et le bon décideur, pour les commerciaux B2B d'Afrique de l'Ouest. Paiement Wave et Orange Money.",m:"<b>350+</b> tests · <b>10+</b> API · SEO programmatique",s:0},
+ {n:"Kanaga",url:"https://getkanaga.com",img:"/img/kanaga.svg",b:"En ligne",c:"live",p:"Repère les arnaques et les usurpations de marque sur TikTok, vidéos en wolof comprises. Un rapport chaque matin.",m:"<b>129</b> tests · cascade règles → IA · ≈ 0,21 $ par passage",s:2},
+ {n:"Relais",url:"https://github.com/ROCK2345T/product-portfolio/blob/main/docs/06-relais.md",img:"/img/relais.png",b:"Usage interne",c:"",p:"Prospection B2B par e-mail pilotée par un agent : collecte, rédaction encadrée, séquences, délivrabilité surveillée.",m:"<b>261</b> tests · SPF, DKIM, DMARC · pause automatique",s:1},
+ {n:"Karnet",url:"https://karnet.cheickstudio.com",ico:"K",bg:"#3b6fe0",b:"En équipe",c:"team",p:"CRM mobile pour les commerçants de Dakar. Je livre les écrans et les parcours dans une équipe de trois.",m:"<b>58</b> commits · une PR par tâche · maquette de 33 écrans",s:3},
+ {n:"Dossier prêt",ico:"D",bg:"#0f766e",b:"En test",c:"test",p:"Lit un dossier d'appel d'offres et prépare la réponse. Chaque citation est vérifiée par le code.",m:"<b>125</b> tests · parcours 90/90 · plafond IA à vie",s:4,k:11},
+ {n:"Sous-titres Studio",ico:"S",bg:"#7c3aed",b:"En test",c:"test",p:"Sous-titres automatiques pour les vidéos, avec export MP4, sur le serveur ou directement sur l'appareil.",m:"<b>90,2 %</b> de mots justes en moyenne · <b>68</b> tests",s:4,k:19},
+ {n:"Carnet de recettes",ico:"C",bg:"#ea580c",b:"En test",c:"test",p:"Une recette tapée ou prise en photo devient une fiche propre, à relire avant de l'enregistrer.",m:"<b>91</b> tests · 19/20 sur le corpus d'essai",s:4,k:24},
+ {n:"Histoires du soir",ico:"H",bg:"#1e3a8a",b:"En test",c:"test",p:"Lecteur d'histoires pour enfants, hors ligne, avec minuterie et reprise là où on s'est arrêté.",m:"<b>54</b> tests · e2e 35/35 · aucun serveur",s:4,k:20},
+ {n:"Rétro Pose",ico:"R",bg:"#be185d",b:"En test",c:"test",p:"Appareil photo au rendu argentique, sans serveur et sans collecte de données.",m:"<b>30</b> tests · Android natif",s:4,k:20}
+];
+const spark=(d)=>{const w=500,h=64,mx=Math.max(...d,1),pts=d.map((v,i)=>[i*(w/(d.length-1)),h-4-(v/mx)*(h-10)]);
+ const line=pts.map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join(" ");
+ return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path d="${line} L${w} ${h} L0 ${h}Z" fill="#f3f3f3"/><path d="${line}" fill="none" stroke="#3a3a3a" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`};
+document.getElementById("products").innerHTML=products.map(p=>{
+ const data=p.k?[0,0,0,0,0,0,p.k,0]:series[p.s].data;
+ const ico=p.img?`<span class="ico"><img src="${p.img}" alt=""></span>`:`<span class="ico" style="background:${p.bg}">${p.ico}</span>`;
+ const tag=p.url?"a":"div",href=p.url?` href="${p.url}"`:"";
+ return `<${tag} class="card"${href}><div class="card-top">${ico}<h3>${p.n}</h3><span class="badge ${p.c}">${p.b}</span></div><p>${p.p}</p><div class="meta">${p.m}</div>${spark(data)}</${tag}>`}).join("");
+</script>
+</body>
+</html>
