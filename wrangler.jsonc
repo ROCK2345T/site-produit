@@ -1,5 +1,11 @@
 {
   "name": "cheick-produit",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./public", "not_found_handling": "404-page" }
+  "workers_dev": false,
+  "assets": { "directory": "./public", "binding": "ASSETS", "not_found_handling": "404-page", "run_worker_first": true },
+  "routes": [
+    { "pattern": "cheickmedia.com/*", "zone_name": "cheickmedia.com" },
+    { "pattern": "www.cheickmedia.com/*", "zone_name": "cheickmedia.com" }
+  ]
 }
