@@ -82,7 +82,7 @@ function toile(c){
     badge.style.setProperty("--ref",(50+torsion*3.2)+"%");
   }
   let larg=0;
-  T.change=()=>{if(Math.abs(T.l-larg)>1||!q){const debut=!larg;larg=T.l;place(debut);dessine()}};
+  T.change=()=>{if(T.l<50)return;if(Math.abs(T.l-larg)>1||!q){const debut=!larg;larg=T.l;place(debut);dessine();badge.classList.add("pret")}};
   T.change();
   const local=e=>{const r=scene.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
   if(calme)return;
@@ -90,7 +90,7 @@ function toile(c){
   badge.addEventListener("pointermove",e=>{if(prise)Object.assign(prise,local(e))});
   const lache=()=>{prise=null;badge.classList.remove("pris")};
   ["pointerup","pointercancel","lostpointercapture"].forEach(n=>badge.addEventListener(n,lache));
-  boucle(scene,(dt,t)=>{reste+=dt;const h=1/120;while(reste>=h){physique(h,t);reste-=h}dessine()});
+  boucle(scene,(dt,t)=>{if(!q)return;reste+=dt;const h=1/120;while(reste>=h){physique(h,t);reste-=h}dessine()});
 })();
 
 /* ---------- Portrait : le code apparaît sous le curseur, avec des éclairs ---------- */
