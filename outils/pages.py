@@ -78,7 +78,7 @@ def page(p):
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:url" content="{url}">
 <meta property="og:title" content="{html.escape(p["titre"])}"><meta property="og:description" content="{html.escape(p["desc"])}">
-<meta property="og:image" content="{U}/img/og-badge.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="{U}/img/apercu.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#05060c">
 {POLICES}
 <link rel="stylesheet" href="/css/site.css?v={V}">
