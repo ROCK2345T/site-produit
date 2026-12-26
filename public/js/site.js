@@ -144,36 +144,23 @@ function toile(c){
 })();
 
 /* ---------- Produits, études de cas, graphique ---------- */
-const semaines=["19 oct","26 oct","2 nov","9 nov","16 nov","23 nov","30 nov","7 déc"];
-// Commits par semaine ISO (S43 à S50, 2026), tirés de git log de chaque dépôt.
+const semaines=["19 oct","26 oct","2 nov","9 nov","16 nov","23 nov","30 nov","7 déc","14 déc","21 déc"];
+// Commits par semaine ISO (S43 à S52, 2026), tirés de git log de chaque dépôt.
 const series=[
- {n:"Samalid",c:"#ff4d1c",d:[0,0,0,0,56,18,16,0]},
- {n:"Relais",c:"#f5f6fa",d:[0,0,0,18,8,3,28,6]},
- {n:"Kanaga",c:"#5ee9b5",d:[0,0,0,0,2,0,2,2]},
- {n:"CRM en équipe",c:"#6f9dff",d:[18,8,2,0,12,18,0,0]},
- {n:"Apps mobiles",c:"#ffb45e",d:[0,0,0,0,0,0,94,0]}
+ {n:"Samalid",c:"#ff4d1c",d:[0,0,0,0,56,18,16,0,0,1]},
+ {n:"Relais",c:"#f5f6fa",d:[0,0,0,18,8,3,28,12,2,0]},
+ {n:"Kanaga",c:"#5ee9b5",d:[0,0,0,0,2,0,2,5,0,0]},
+ {n:"Karnet, en équipe",c:"#6f9dff",d:[18,8,2,0,12,15,0,0,1,0]},
+ {n:"Dossier prêt",c:"#ffb45e",d:[0,0,0,0,0,0,11,0,0,0]}
 ];
-const fleche='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
-const produits=[
- ["Samalid","samalid","ligne","En production","Des numéros qui passent et le bon décideur, pour les commerciaux B2B d'Afrique de l'Ouest. Paiement Wave et Orange Money.","<b>350+</b> tests · <b>10+</b> API · SEO programmatique","https://samalid.com","Voir le site"],
- ["Kanaga","kanaga","ligne","En ligne","Repère les arnaques et les usurpations de marque sur TikTok, vidéos en wolof comprises. Un rapport chaque matin.","<b>129</b> tests · règles puis IA · ≈ 0,21 $ par passage","https://getkanaga.com","Voir le site"],
- ["Relais","","interne","Usage interne","Prospection B2B par e-mail pilotée par un agent : collecte, rédaction encadrée, séquences, délivrabilité surveillée.","<b>261</b> tests · SPF, DKIM, DMARC · pause automatique","https://github.com/ROCK2345T/product-portfolio/blob/main/docs/06-relais.md","Lire l'étude de cas"],
- ["Karnet","karnet","equipe","En équipe","CRM mobile pour les commerçants de Dakar. Je livre les écrans et les parcours dans une équipe de trois.","<b>58</b> commits · une PR par tâche · maquette de 33 écrans","https://karnet.cheickstudio.com","Essayer le prototype"],
- ["Dossier prêt","dossierpret","","En test","Lit un dossier d'appel d'offres et prépare la réponse. Chaque citation est vérifiée par le code.","<b>125</b> tests · parcours 90/90 · plafond IA à vie"],
- ["Sous-titres Studio","soustitres","","En test","Sous-titres automatiques pour les vidéos, avec export MP4, sur le serveur ou directement sur l'appareil.","<b>90,2 %</b> de mots justes en moyenne · <b>68</b> tests"],
- ["Carnet de recettes","recettes","","En test","Une recette tapée ou prise en photo devient une fiche propre, à relire avant de l'enregistrer.","<b>91</b> tests · 19/20 sur le corpus d'essai"],
- ["Histoires du soir","histoires","","En test","Lecteur d'histoires pour enfants, hors ligne, avec minuterie et reprise là où on s'est arrêté.","<b>54</b> tests · e2e 35/35 · aucun serveur"],
- ["Rétro Pose","retropose","","En test","Appareil photo au rendu argentique, sans serveur et sans collecte de données.","<b>30</b> tests · Android natif"]
-];
-$("#produits").innerHTML=produits.map(([n,i,c,e,p,m,u,l],k)=>`<article class="carte produit monte" style="--d:${k%3*80}ms"><div class="vue">${i?`<img src="/img/produits/${i}.webp" alt="Écran d'accueil de ${n}" width="880" height="493" loading="lazy">`:'<div class="flux" aria-hidden="true"><span>Collecte</span><i></i><span>Rédaction</span><i></i><span>Envoi</span><i></i><span>Suivi</span></div>'}<span class="etat ${c}">${e}</span></div><div class="produit-t"><h3>${n}</h3><p>${p}</p><div class="mesure">${m}</div>${u?`<div class="voir"><a href="${u}">${l}<span class="saut"> : ${n}</span>${fleche}</a></div>`:""}</div></article>`).join("");
 (function(){
-  const NS="http://www.w3.org/2000/svg",svg=$("#graph"),L=48,R=812,H=10,B=262,max=150,larg=54,pas=(R-L)/8;
+  const NS="http://www.w3.org/2000/svg",svg=$("#graph"),L=48,R=812,H=10,B=262,max=90,larg=46,pas=(R-L)/10;
   const el=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;svg.append(e);return e};
-  [0,50,100,150].forEach(v=>{const y=B-v/max*(B-H);el("line",{x1:L,x2:R,y1:y,y2:y,stroke:"#ffffff1f"});el("text",{x:L-12,y:y+5,"text-anchor":"end","font-size":14,fill:"#8b92a6"},v)});
+  [0,30,60,90].forEach(v=>{const y=B-v/max*(B-H);el("line",{x1:L,x2:R,y1:y,y2:y,stroke:"#ffffff1f"});el("text",{x:L-12,y:y+5,"text-anchor":"end","font-size":14,fill:"#8b92a6"},v)});
   semaines.forEach((s,i)=>{let y=B;const x=L+i*pas+(pas-larg)/2;
     series.forEach(r=>{const v=r.d[i];if(!v)return;const h=v/max*(B-H);y-=h;const b=el("rect",{x,y,width:larg,height:Math.max(h-2,1),rx:3,fill:r.c});const t=document.createElementNS(NS,"title");t.textContent=`${r.n} : ${v} commits`;b.append(t)});
     el("text",{x:x+larg/2,y:y-8,"text-anchor":"middle","font-size":14,"font-weight":600,fill:"#f5f6fa"},series.reduce((a,r)=>a+r.d[i],0));
-    el("text",{x:x+larg/2,y:B+26,"text-anchor":"middle","font-size":14,fill:"#8b92a6"},s)});
+    el("text",{x:x+larg/2,y:B+26,"text-anchor":"middle","font-size":14,fill:"#8b92a6","class":i%2?"un-sur-deux":""},s)});
   $("#legende").innerHTML=series.map(r=>`<span><i style="background:${r.c}"></i>${r.n}</span>`).join("");
 })();
 

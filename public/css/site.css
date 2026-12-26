@@ -88,7 +88,7 @@ section{padding:96px 0;overflow-x:clip}
 
 .sous-titre{font-size:24px;font-weight:600;margin:80px 0 24px;padding-left:16px;border-left:3px solid var(--accent)}
 .trois,.quatre,.produits{display:grid;gap:20px}
-.trois{grid-template-columns:repeat(3,1fr)}.quatre{grid-template-columns:repeat(4,1fr);margin-top:48px}.produits{grid-template-columns:repeat(3,1fr)}
+.trois{grid-template-columns:repeat(3,1fr)}.quatre{grid-template-columns:repeat(4,1fr);margin-top:48px}.produits{grid-template-columns:repeat(6,1fr)}.produit{grid-column:span 2}.produit:nth-child(-n+2){grid-column:span 3}
 .carte{position:relative;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(160deg,var(--surface-2),var(--surface));padding:24px;transition:border-color .25s,transform .2s;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
 .carte:hover{border-color:#ff7a3d99}
 .carte h3{font-size:19px;line-height:1.3;font-weight:600}
@@ -120,13 +120,24 @@ section{padding:96px 0;overflow-x:clip}
 .flux i{width:14px;height:1px;background:var(--accent-2)}
 .cas{display:block;text-decoration:none;color:var(--text-2)}
 .panneau[hidden]{display:none}
-.panneau .duo{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.duo{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .cas em{display:block;font:500 13px/1 var(--mono);font-style:normal;color:var(--accent-2);margin-bottom:12px}
 .graph{padding:28px}.graph h3{font-size:26px}
 .graph svg{width:100%;height:auto;display:block;margin-top:20px}
 .legende{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;margin-top:16px}
 .legende span{display:inline-flex;align-items:center;gap:8px}.legende i{width:11px;height:11px;border-radius:3px}
 
+.suite{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-weight:600;font-size:15px;color:var(--accent-2)}.suite svg{width:16px;height:16px}
+.cas h3+p{margin-top:10px;font-size:15px}
+.etroit{max-width:760px}.faq{display:grid;gap:12px}.etroit .faq{margin-top:40px}
+.faq details{border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.faq summary{padding:18px 22px;font:600 17px/1.4 var(--titre);color:var(--text);cursor:pointer}
+.faq summary::marker{color:var(--accent)}.faq p{padding:0 22px 20px;max-width:65ch}
+.service{padding:128px 0 0}.service .intro{margin-top:24px;max-width:38em;font-size:18px}.service .sous-titre{margin-top:64px;scroll-margin-top:96px}
+.fil{font-size:14px;color:var(--text-3);margin-bottom:28px}.fil a{display:inline-block;padding:6px 0}
+.exemple{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center}.exemple img{width:100%;height:auto;border-radius:9px;display:block}.exemple .btn{margin-top:22px}
+.etapes{padding-left:22px;display:grid;gap:14px;max-width:65ch}.etapes li::marker{color:var(--accent-2);font-weight:600}
+.pied{display:flex;flex-wrap:wrap;gap:4px 20px}.pied a{padding:6px 0;color:var(--text-2)}
 .contact{text-align:center;border:1px solid #ff4d1c66;border-radius:24px;padding:72px 24px;background:radial-gradient(70% 130% at 50% 120%,#ff4d1c4d,transparent 70%),var(--surface)}
 .contact .titre-s{margin-bottom:16px}.contact p{max-width:34em;margin:0 auto}
 .contact .actions{justify-content:center;margin:32px 0 0}
@@ -138,7 +149,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 
 @media (max-width:1080px){
   .apropos{grid-template-columns:1fr 1fr}.apropos .portrait{grid-row:1/3;grid-column:2}.apropos>div:last-child{grid-column:1}
-  .produits,.trois{grid-template-columns:1fr 1fr}.quatre{grid-template-columns:1fr 1fr}
+  .produits,.trois{grid-template-columns:1fr 1fr}.produit,.produit:nth-child(-n+2){grid-column:auto}.quatre{grid-template-columns:1fr 1fr}
 }
 @media (max-width:900px){
   .hero{display:block;min-height:0;padding:112px 0 0}
@@ -147,9 +158,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 }
 @media (max-width:700px){
   .wrap{width:calc(100% - 40px)}section{padding:64px 0}
-  .nav{top:10px}.nav a{padding:12px 13px;font-size:14px}.graph svg text{font-size:25px}.graph svg{overflow:visible}
+  .nav{top:10px}.nav a{padding:12px 13px;font-size:14px}.graph svg text{font-size:25px}.graph .un-sur-deux{display:none}.exemple{grid-template-columns:1fr!important}.service h1{font-size:36px}.graph svg{overflow:visible}
   .apropos{display:flex;flex-direction:column;align-items:stretch;gap:32px}.apropos .portrait{order:-1;width:min(320px,100%);align-self:center}
-  .produits,.trois,.panneau .duo{grid-template-columns:1fr}.quatre{gap:12px}.stat{padding:18px}.stat strong{font-size:36px}
+  .produits,.trois,.duo{grid-template-columns:1fr}.quatre{gap:12px}.stat{padding:18px}.stat strong{font-size:36px}
   .onglets{width:100%}.onglets button{flex:1;padding:12px 6px;font-size:14px}
   .graph{padding:20px 14px}.dispo{margin:8px 0 0;width:100%}
   .actions .btn{flex:1 1 auto}

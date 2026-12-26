@@ -1,0 +1,68 @@
+# Cheick N'Diaye, développeur web et SaaS à Dakar
+
+> Cheick Sidath N'Diaye est développeur web et SaaS à Dakar (Sénégal). Il conçoit et met en ligne des logiciels B2B : applications web, paiement Wave et Orange Money, agents IA.
+
+## En bref
+- Lieu : Dakar, Sénégal (GMT), travail à distance possible
+- Langue de travail : français
+- Disponibilité : freelance, janvier à juin 2027
+- Technologies : TypeScript, React, TanStack Start, Convex, Tailwind CSS, Cloudflare Workers, Vitest, Playwright
+- Contact : cheick@cheickstudio.com
+- GitHub : https://github.com/ROCK2345T
+- Activité vidéo du même auteur : https://cheickstudio.com
+
+## Produits
+- [Samalid](https://samalid.com) : SaaS de prospection pour les commerciaux B2B d'Afrique de l'Ouest : numéros vérifiés, contact du décideur, carnet d'appels, paiement Wave et Orange Money. En production depuis novembre 2026.
+- [Kanaga](https://getkanaga.com) : Repère les arnaques et les usurpations de marque sur TikTok, vidéos en wolof comprises. En ligne depuis décembre 2026.
+- [Relais](https://github.com/ROCK2345T/product-portfolio/blob/main/docs/06-relais.md) : Outil de prospection par e-mail piloté par un agent IA. Usage interne.
+- [Karnet](https://karnet.cheickstudio.com) : CRM mobile pour les commerçants de Dakar, développé en équipe de trois. Prototype public.
+- Dossier prêt : Contrôle d'un dossier d'appel d'offres avant son dépôt. En test.
+
+## Services
+- [Développeur web à Dakar](https://cheickmedia.com/developpeur-web-dakar/) : Je suis Cheick N'Diaye, développeur web à Dakar. Je crée des applications web et des SaaS, c'est-à-dire des logiciels utilisés en ligne et payés par abonnement, de l'idée à la mise en production.
+- [Intégration Wave et Orange Money](https://cheickmedia.com/integration-wave-orange-money/) : Je branche le paiement mobile dans les applications web : le client paie avec Wave, Orange Money ou sa carte, la confirmation arrive au serveur, et son accès s'active sans intervention.
+- [Agents IA pour les entreprises au Sénégal](https://cheickmedia.com/agents-ia-senegal/) : Un agent IA est un programme qui enchaîne plusieurs étapes avec un modèle d'IA pour accomplir une tâche. J'en construis pour des usages précis, avec un coût plafonné et un humain qui décide.
+
+## Questions fréquentes
+### Qui est Cheick N'Diaye ?
+Cheick N'Diaye est développeur web et SaaS à Dakar, au Sénégal. Il a conçu et mis en ligne Samalid, un logiciel de prospection pour les commerciaux d'Afrique de l'Ouest, et Kanaga, qui repère les arnaques sur TikTok.
+
+### Quels logiciels pouvez-vous construire ?
+Des applications web et des SaaS (logiciels par abonnement) : espace client, tableau de bord, paiement Wave et Orange Money, connexion à d'autres services par API, et agents IA avec plafond de dépense.
+
+### Avec quelles technologies travaillez-vous ?
+TypeScript, React, TanStack Start, Convex, Tailwind CSS et shadcn/ui, hébergés sur Cloudflare. Les tests passent par Vitest et Playwright.
+
+### Travaillez-vous à distance ?
+Oui. Je suis à Dakar, à l'heure GMT, soit une heure de décalage avec Paris en hiver. Je travaille en français.
+
+### Combien coûte une application ?
+Le prix dépend du nombre d'écrans, des paiements et des services à connecter. Décrivez-moi le besoin par e-mail : vous recevez un devis écrit avant tout engagement.
+
+### Quelle différence entre un site web et une application web ?
+Un site présente une activité. Une application permet de faire quelque chose : se connecter, enregistrer, payer, suivre. Si vos utilisateurs doivent retrouver leurs données, il vous faut une application.
+
+### Combien coûte une application web à Dakar ?
+Tout dépend du nombre d'écrans, des paiements et des connexions à d'autres services. Je chiffre par écrit après avoir compris le besoin.
+
+### Est-ce que l'application marchera avec une connexion lente ?
+C'est un point que je traite dès le départ : pages légères, hébergement réparti dans le monde par Cloudflare, et test sur petit écran avant la livraison.
+
+### Faut-il un compte marchand ?
+Oui, chez Wave et Orange Money, ou chez un agrégateur qui regroupe plusieurs moyens de paiement. Le compte est à votre nom et l'argent arrive chez vous.
+
+### Agrégateur ou connexion directe ?
+Un agrégateur se branche une fois pour plusieurs moyens de paiement, contre une commission. La connexion directe demande un contrat et un développement par opérateur. Le choix dépend de votre volume.
+
+### Peut-on faire un abonnement mensuel avec le paiement mobile ?
+Oui, avec un rappel avant l'échéance et un nouveau paiement validé par le client. C'est le fonctionnement retenu pour Samalid.
+
+### Combien coûte l'IA à l'usage ?
+Chaque appel à un modèle est facturé selon la quantité de texte ou de vidéo traitée. Je mesure ce coût avant la mise en ligne et je pose un plafond avec un bouton d'arrêt.
+
+### Et si l'IA se trompe ?
+Elle se trompera parfois. C'est pour cela que les réponses importantes citent leur source, que le code vérifie ce qui peut l'être, et qu'une personne valide les cas sensibles.
+
+### Faut-il toujours un agent IA ?
+Non. Une règle simple ou un seul appel à un modèle suffit souvent, et coûte moins cher. Je le dis avant de commencer.
+
